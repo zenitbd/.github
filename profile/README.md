@@ -30,13 +30,6 @@ ZenIT BD is a virtual digital agency based in Bangladesh, working remotely with 
 | **Automation & AI** | Workflow automation, AI automation and smart business tools |
 | **Digital Marketing** | Social media, advertising and online growth |
 
-## How We Work
-
-- **Private by default** — client projects are kept in private repositories.
-- **Sector-based teams** — developers access only the projects in their sector.
-- **Reviewed changes** — work is checked before it is merged and delivered.
-- **Clear communication** — defined scope, regular progress updates and honest timelines.
-
 ## Contact
 
 | Channel | Details |
