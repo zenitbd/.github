@@ -30,6 +30,16 @@ ZenIT BD is a virtual digital agency based in Bangladesh, working remotely with 
 | **Automation & AI** | Workflow automation, AI automation and smart business tools |
 | **Digital Marketing** | Social media, advertising and online growth |
 
+## Active Projects by Sector
+
+| Project / Repository | Sector | Stack | Visibility |
+| --- | --- | --- | --- |
+| `zenitbd/zenitbd-website` | Frontend & Backend | Laravel 13, PHP 8.3 | Private |
+| `zenitbd/studenttimesbd` | Frontend & Backend | Laravel 13, PHP 8.3 | Private |
+| `zenitbd/bdmedicines` | Frontend & Backend | Laravel (Split `public_html` structure) | Private |
+| `zenitbd/basavara` | Frontend & Backend | Laravel 13, PHP 8.3, Breeze, Cloudinary | Private |
+| `zenitbd/sportsx` | Frontend & Backend | Laravel 12, PHP 8.2 | Private |
+
 ## Contact
 
 | Channel | Details |
